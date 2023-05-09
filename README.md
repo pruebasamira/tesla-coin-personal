@@ -13,8 +13,8 @@ In this assessment, complete the dapp to allow users to connect their wallet acc
 
 ## Stateful smart contracts
 
-#### Basic checks for all smart contracts
-`Rekey`, `CloseRemainderTo` and `AssetCloseTo` fields should be zero addresses.
+### ABI Compliance
+All contracts are required to follow [ARC4](https://github.com/algorandfoundation/ARCs/blob/main/ARCs/arc-0004.md) standards.
 
 ### Minting Contract
 Complete the stateful smart contract `assets/MintApp.py` which allows only the contract creator to mint, transfer and burn TESLA coins. These are the following features required for each function,
@@ -83,7 +83,7 @@ Complete the necessary codes in the `src` folder so that end users can do the fo
 3. Display remaining TESLA coins in the holding contract.
 
 ## Testing
-Write test cases to cover the successful contract deployment, as well as negative tests.
+Write test cases to cover the successful contract deployment, as well as negative tests. Testing should be done on `SandNet`.
 
 Your contracts should cover at least the following negative tests.
 
