@@ -1,45 +1,120 @@
-# tesla-developer-assessment
+# Assessment on Algorand Smart Contracts
+In this assessment, complete the dapp to allow users to connect their wallet accounts and purchase TESLA coins. You will also need to deploy the contracts required to mint and transfer the coins.
 
-This project has been generated using AlgoKit. See below for default getting started instructions.
+#### TESLA coin details
+- total amount: 1000000
+- decimals: 0
+- asset name: Tesla
+- asset unit name: TSLA
+- manager: -
+- clawback : -
+- freeze: -
+- reserve: -
 
-# Setup
+## Stateful smart contracts
 
-### Initial setup
+#### Basic checks for all smart contracts
+`Rekey`, `CloseRemainderTo` and `AssetCloseTo` fields should be zero addresses.
 
-1. Clone this repository: `git clone {repository_url}`
-2. Install pre-requisites:
-   - If you have AlgoKit installed, run `algokit bootstrap poetry` within this folder;
-   - or:
-     - Install `Python` - [Link](https://www.python.org/downloads/): The minimum required version is `3.10`. Ensure you can execute `python -V` and get `3.10`+.
-     - Install `Poetry` - [Link](https://python-poetry.org/docs/#installation): The minimum required version is `1.2`. Ensure you can execute `poetry -V` and get `1.2`+.
-     - If you're not using PyCharm, then run `poetry install` in the root directory (this should set up `.venv` and also install all Python dependencies) - PyCharm will do this for you automatically on startup 🪄.
-3. Open the project and start debugging / developing via:
-   - VS Code
-     1. Open the repository root in VS Code
-     2. Install recommended extensions
-     3. Hit F5 (or whatever you have debug mapped to) and it should start running with breakpoint debugging.
-        (**NOTE:** The first time you run, VS Code may prompt you to select the Python Interpreter. Select python from the .venv path within this project)
-   - IDEA (e.g. PyCharm)
-     1. Open the repository root in the IDE
-     2. It should automatically detect it's a Poetry project and set up a Python interpreter and virtual environment.
-     3. Hit Shift+F9 (or whatever you have debug mapped to) and it should start running with breakpoint debugging.
-   - Other
-     1. Open the repository root in your text editor of choice
-     2. In a terminal run `poetry shell`
-     3. Run `python app.py` through your debugger of choice
+### Minting Contract
+Complete the stateful smart contract `assets/MintApp.py` which allows only the contract creator to mint, transfer and burn TESLA coins. These are the following features required for each function,
 
-### Subsequently
+#### Minting
+1. Prevent double asset creation.
+2. Create TESLA asset via app call.
 
-1. If you update to the latest source code and there are new dependencies you will need to run `poetry install` again
-2. Follow step 3 above
+#### Transfer
+1. Enough supply to conduct asset transfer.
+2. Asset must be created before calling this function.
+3. Verify address of the holdings contract.
+4. Transfer TESLA coins to holding contract.
 
-# Tools
+#### Burn
+1. Enough supply to conduct asset transfer.
+2. Verify address of the burn contract.
+3. Transfer TESLA coins to burn contract.
 
-This project makes use of Python to build Algorand smart contracts. The following tools are in use:
+#### Update Addresses
+1. Stores burn and holding app addresses for verification purposes.
 
-- [Poetry](https://python-poetry.org/): Python packaging and dependency management.- [Black](https://github.com/psf/black): A Python code formatter.
-- [Ruff](https://github.com/charliermarsh/ruff): An extremely fast Python linter.
+### Holdings Contract
+Complete the stateful smart contract `assets/HoldingsApp.py` which allows the opt in users to purchase TESLA coins at the cost of `1 TSLA = 5 Algos`. Contract creator can update the price if necessary.
 
-- [mypy](https://mypy-lang.org/): Static type checker.
+#### Init
+1. Saves asset ID and current purchase price in global state.
 
-It has also been configured to have a productive dev experience out of the box in VS Code, see the [.vscode](./.vscode) folder.
+#### Asset Opt In
+1. Contract creator function.
+2. App call to allow contract to opt into that asset.
+
+#### Update price
+1. Contract creator function.
+2. Saves the updated price in global state.
+
+#### Sell tokens
+1. Check existing supply in the holdings contract before selling the tokens.
+2. The sender will have to pay for the inner transaction fees issued by the holdings contract.
+
+### Burn Contract
+Complete the stateful smart contract `assets/BurnApp.py` which allows contract creator to send TESLA coins to it. This contract should not allow anyone to transfer coins out of it.
+
+#### Init
+1. Saves asset ID in global state.
+   
+#### Asset Opt In
+1. Contract creator function.
+2. App call to allow contract to opt into that asset.
+
+## Deployment flow
+1. Deploy and fund the mint contract.
+2. Create TESLA token.
+3. Deploy the holdings contract.
+4. Deploy the burn contract.
+5. Perform asset opt in for holding and burn contracts.
+6. Transfer tokens to holdings contract for public to purchase
+
+Complete the necessary server side actions in `scripts/actions` folder to allow creator to `update prices`, `transfer` and `burn supply`.
+
+## Frontend interaction
+Complete the necessary codes in the `src` folder so that end users can do the following,
+
+1. Connect to their account in the Dapp via a web3 wallet.
+2. Allow user to successfully buy TESLA coins.
+3. Display remaining TESLA coins in the holding contract.
+
+## Testing
+Write test cases to cover the successful contract deployment, as well as negative tests.
+
+Your contracts should cover at least the following negative tests.
+
+- Double asset creation fails
+- Asset creation fails when non-creator calls
+- Asset transfer fails when supply is insufficient
+- Asset burn fails when supply is insufficient
+- Asset transfer fails when non-creator calls
+- Asset burn fails when non-creator calls
+- Updating price of asset fails when not called by creator
+- Selling token fails when supply < amount sold
+- Selling tokens fails when transaction is not grouped
+- Buying 0 token fails
+- Buying tokens with insufficient algos
+- Transfer token to non holding app fails
+- Burn token to non burn app fails
+
+## Setup instructions
+
+### 1. Install packages
+Run `yarn install`
+
+### 2. Update environement variables
+1. Copy `.env.example` to `.env.local`.
+2. Update credentials in `.env` file.
+
+### 3. Compile Contracts
+Run `python assets/<filename>`
+
+### 4. Deploy
+Run `node scripts/deploy.js`
+
+### 5. Run tests
+Run `yarn test` (shortcut to run mocha tests)

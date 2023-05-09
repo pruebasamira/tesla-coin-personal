@@ -164,3 +164,15 @@ cython_debug/
 
 # Received approval test files
 *.received.*
+
+# next.js
+/.next/
+/out/
+
+# local env files
+.env*.local
+
+# vercel
+.vercel
+
+node_modules
