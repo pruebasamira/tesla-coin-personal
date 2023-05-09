@@ -108,7 +108,7 @@ Run `yarn install`
 
 ### 2. Update environement variables
 1. Copy `.env.example` to `.env.local`.
-2. Update credentials in `.env` file.
+2. Update credentials in `.env.local` file.
 
 ### 3. Compile Contracts
 Run `python assets/<filename>`
