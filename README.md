@@ -1,4 +1,4 @@
-# Assessment on Algorand Smart Contracts
+# Tesla Coin Developer Assessment
 In this assessment, complete the dapp to allow users to connect their wallet accounts and purchase TESLA coins. You will also need to deploy the contracts required to mint and transfer the coins.
 
 #### TESLA coin details
@@ -103,18 +103,24 @@ Your contracts should cover at least the following negative tests.
 
 ## Setup instructions
 
-### 1. Install packages
+### 1. Bootstrap Algokit
+Run `algokit bootstrap`
+
+### 2. Install Packages
 Run `yarn install`
 
-### 2. Update environement variables
+### 3. Run virtual env
+Run `poetry shell`
+
+### 4. Update environement variables
 1. Copy `.env.example` to `.env.local`.
 2. Update credentials in `.env.local` file.
 
-### 3. Compile Contracts
+### 4. Compile Contracts
 Run `python assets/<filename>`
 
-### 4. Deploy
+### 5. Deploy
 Run `node scripts/deploy.js`
 
-### 5. Run tests
+### 6. Run tests
 Run `yarn test` (shortcut to run mocha tests)
