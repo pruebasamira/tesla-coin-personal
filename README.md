@@ -1,4 +1,4 @@
-# Assessment on Algorand Smart Contracts
+# Tesla Coin Developer Assessment
 In this assessment, complete the dapp to allow users to connect their wallet accounts and purchase TESLA coins. You will also need to deploy the contracts required to mint and transfer the coins.
 
 #### TESLA coin details
