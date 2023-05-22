@@ -120,7 +120,7 @@ Run `poetry shell`
 Run `python assets/<filename>`
 
 ### 5. Deploy
-Run `node scripts/deploy.js`
+Run `yarn run tsx scripts/deploy.js`
 
 ### 6. Run tests
 Run `yarn test` (shortcut to run mocha tests)
