@@ -103,10 +103,10 @@ Your contracts should cover at least the following negative tests.
 
 ## Setup instructions
 
-### 1. Bootstrap Algokit
-Run `algokit bootstrap`
+### 1. Install Python Packages
+Run `algokit bootstrap poetry`
 
-### 2. Install Packages
+### 2. Install NPM Packages
 Run `yarn install`
 
 ### 3. Run virtual env
