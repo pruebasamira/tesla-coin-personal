@@ -23,9 +23,6 @@ export default function App({ Component, pageProps }) {
         }
     }
     );
-    useEffect(() => {
-        reconnectProviders(walletProviders);
-    }, []);
 
     return (
 
