@@ -1,5 +1,32 @@
 {
     "name": "BurnApp",
-    "methods": [],
+    "methods": [
+        {
+            "name": "init_burn",
+            "args": [
+                {
+                    "type": "uint64",
+                    "name": "asset"
+                }
+            ],
+            "returns": {
+                "type": "void"
+            },
+            "desc": "Configura el ID del asset a recibir."
+        },
+        {
+            "name": "opt_in_to_asset",
+            "args": [
+                {
+                    "type": "asset",
+                    "name": "asset"
+                }
+            ],
+            "returns": {
+                "type": "void"
+            },
+            "desc": "Permite que el contrato acepte el token para ser quemado."
+        }
+    ],
     "networks": {}
 }

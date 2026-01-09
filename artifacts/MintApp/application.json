@@ -1,13 +1,34 @@
 {
-    "hints": {},
+    "hints": {
+        "create_tesla_coin(string,string,uint64,uint64)uint64": {
+            "call_config": {
+                "no_op": "CALL"
+            }
+        },
+        "update_app_addresses(address,address)void": {
+            "call_config": {
+                "no_op": "CALL"
+            }
+        },
+        "transfer_to_holdings(account,uint64,asset)void": {
+            "call_config": {
+                "no_op": "CALL"
+            }
+        },
+        "burn_supply(account,uint64,asset)void": {
+            "call_config": {
+                "no_op": "CALL"
+            }
+        }
+    },
     "source": {
-        "approval": "I3ByYWdtYSB2ZXJzaW9uIDgKaW50Y2Jsb2NrIDAKdHhuIE51bUFwcEFyZ3MKaW50Y18wIC8vIDAKPT0KYm56IG1haW5fbDIKZXJyCm1haW5fbDI6CnR4biBPbkNvbXBsZXRpb24KaW50Y18wIC8vIE5vT3AKPT0KYm56IG1haW5fbDQKZXJyCm1haW5fbDQ6CnR4biBBcHBsaWNhdGlvbklECmludGNfMCAvLyAwCj09CmFzc2VydApwdXNoaW50IDEgLy8gMQpyZXR1cm4=",
+        "approval": "I3ByYWdtYSB2ZXJzaW9uIDgKaW50Y2Jsb2NrIDAgMSA0CmJ5dGVjYmxvY2sgMHg2MTczNzM2NTc0NWY2OTY0IDB4Njg2ZjZjNjQ2OTZlNjc3MzVmNjE2NDY0NzI2NTczNzMgMHg2Mjc1NzI2ZTVmNjE2NDY0NzI2NTczNzMgMHgKdHhuIE51bUFwcEFyZ3MKaW50Y18wIC8vIDAKPT0KYm56IG1haW5fbDEwCnR4bmEgQXBwbGljYXRpb25BcmdzIDAKcHVzaGJ5dGVzIDB4MTE4MDVjMzggLy8gImNyZWF0ZV90ZXNsYV9jb2luKHN0cmluZyxzdHJpbmcsdWludDY0LHVpbnQ2NCl1aW50NjQiCj09CmJueiBtYWluX2w5CnR4bmEgQXBwbGljYXRpb25BcmdzIDAKcHVzaGJ5dGVzIDB4YzRlMWMwMjEgLy8gInVwZGF0ZV9hcHBfYWRkcmVzc2VzKGFkZHJlc3MsYWRkcmVzcyl2b2lkIgo9PQpibnogbWFpbl9sOAp0eG5hIEFwcGxpY2F0aW9uQXJncyAwCnB1c2hieXRlcyAweGUzN2JkN2JlIC8vICJ0cmFuc2Zlcl90b19ob2xkaW5ncyhhY2NvdW50LHVpbnQ2NCxhc3NldCl2b2lkIgo9PQpibnogbWFpbl9sNwp0eG5hIEFwcGxpY2F0aW9uQXJncyAwCnB1c2hieXRlcyAweDBmM2ZjMmY0IC8vICJidXJuX3N1cHBseShhY2NvdW50LHVpbnQ2NCxhc3NldCl2b2lkIgo9PQpibnogbWFpbl9sNgplcnIKbWFpbl9sNjoKdHhuIE9uQ29tcGxldGlvbgppbnRjXzAgLy8gTm9PcAo9PQp0eG4gQXBwbGljYXRpb25JRAppbnRjXzAgLy8gMAohPQomJgphc3NlcnQKY2FsbHN1YiBidXJuc3VwcGx5Y2FzdGVyXzgKaW50Y18xIC8vIDEKcmV0dXJuCm1haW5fbDc6CnR4biBPbkNvbXBsZXRpb24KaW50Y18wIC8vIE5vT3AKPT0KdHhuIEFwcGxpY2F0aW9uSUQKaW50Y18wIC8vIDAKIT0KJiYKYXNzZXJ0CmNhbGxzdWIgdHJhbnNmZXJ0b2hvbGRpbmdzY2FzdGVyXzcKaW50Y18xIC8vIDEKcmV0dXJuCm1haW5fbDg6CnR4biBPbkNvbXBsZXRpb24KaW50Y18wIC8vIE5vT3AKPT0KdHhuIEFwcGxpY2F0aW9uSUQKaW50Y18wIC8vIDAKIT0KJiYKYXNzZXJ0CmNhbGxzdWIgdXBkYXRlYXBwYWRkcmVzc2VzY2FzdGVyXzYKaW50Y18xIC8vIDEKcmV0dXJuCm1haW5fbDk6CnR4biBPbkNvbXBsZXRpb24KaW50Y18wIC8vIE5vT3AKPT0KdHhuIEFwcGxpY2F0aW9uSUQKaW50Y18wIC8vIDAKIT0KJiYKYXNzZXJ0CmNhbGxzdWIgY3JlYXRldGVzbGFjb2luY2FzdGVyXzUKaW50Y18xIC8vIDEKcmV0dXJuCm1haW5fbDEwOgp0eG4gT25Db21wbGV0aW9uCmludGNfMCAvLyBOb09wCj09CmJueiBtYWluX2wxMgplcnIKbWFpbl9sMTI6CnR4biBBcHBsaWNhdGlvbklECmludGNfMCAvLyAwCj09CmFzc2VydAppbnRjXzEgLy8gMQpyZXR1cm4KCi8vIGdldF9hc3NldF9zdXBwbHkKZ2V0YXNzZXRzdXBwbHlfMDoKcHJvdG8gMCAxCmdsb2JhbCBDdXJyZW50QXBwbGljYXRpb25BZGRyZXNzCmJ5dGVjXzAgLy8gImFzc2V0X2lkIgphcHBfZ2xvYmFsX2dldAphc3NldF9ob2xkaW5nX2dldCBBc3NldEJhbGFuY2UKc3RvcmUgMQpzdG9yZSAwCmxvYWQgMQphc3NlcnQKbG9hZCAwCnJldHN1YgoKLy8gY3JlYXRlX3Rlc2xhX2NvaW4KY3JlYXRldGVzbGFjb2luXzE6CnByb3RvIDQgMQppbnRjXzAgLy8gMAp0eG4gU2VuZGVyCmdsb2JhbCBDcmVhdG9yQWRkcmVzcwo9PQovLyB1bmF1dGhvcml6ZWQKYXNzZXJ0CmJ5dGVjXzAgLy8gImFzc2V0X2lkIgphcHBfZ2xvYmFsX2dldAppbnRjXzAgLy8gMAo9PQphc3NlcnQKaXR4bl9iZWdpbgpwdXNoaW50IDMgLy8gYWNmZwppdHhuX2ZpZWxkIFR5cGVFbnVtCmZyYW1lX2RpZyAtMgppdHhuX2ZpZWxkIENvbmZpZ0Fzc2V0VG90YWwKZnJhbWVfZGlnIC0xCml0eG5fZmllbGQgQ29uZmlnQXNzZXREZWNpbWFscwpmcmFtZV9kaWcgLTQKZXh0cmFjdCAyIDAKaXR4bl9maWVsZCBDb25maWdBc3NldE5hbWUKZnJhbWVfZGlnIC0zCmV4dHJhY3QgMiAwCml0eG5fZmllbGQgQ29uZmlnQXNzZXRVbml0TmFtZQpnbG9iYWwgQ3VycmVudEFwcGxpY2F0aW9uQWRkcmVzcwppdHhuX2ZpZWxkIENvbmZpZ0Fzc2V0TWFuYWdlcgppdHhuX3N1Ym1pdApieXRlY18wIC8vICJhc3NldF9pZCIKaXR4biBDcmVhdGVkQXNzZXRJRAphcHBfZ2xvYmFsX3B1dApieXRlY18wIC8vICJhc3NldF9pZCIKYXBwX2dsb2JhbF9nZXQKZnJhbWVfYnVyeSAwCnJldHN1YgoKLy8gdXBkYXRlX2FwcF9hZGRyZXNzZXMKdXBkYXRlYXBwYWRkcmVzc2VzXzI6CnByb3RvIDIgMAp0eG4gU2VuZGVyCmdsb2JhbCBDcmVhdG9yQWRkcmVzcwo9PQovLyB1bmF1dGhvcml6ZWQKYXNzZXJ0CmJ5dGVjXzEgLy8gImhvbGRpbmdzX2FkZHJlc3MiCmZyYW1lX2RpZyAtMgphcHBfZ2xvYmFsX3B1dApieXRlY18yIC8vICJidXJuX2FkZHJlc3MiCmZyYW1lX2RpZyAtMQphcHBfZ2xvYmFsX3B1dApyZXRzdWIKCi8vIHRyYW5zZmVyX3RvX2hvbGRpbmdzCnRyYW5zZmVydG9ob2xkaW5nc18zOgpwcm90byAzIDAKdHhuIFNlbmRlcgpnbG9iYWwgQ3JlYXRvckFkZHJlc3MKPT0KLy8gdW5hdXRob3JpemVkCmFzc2VydApieXRlY18wIC8vICJhc3NldF9pZCIKYXBwX2dsb2JhbF9nZXQKaW50Y18wIC8vIDAKIT0KYXNzZXJ0CmZyYW1lX2RpZyAtMwp0eG5hcyBBY2NvdW50cwpieXRlY18xIC8vICJob2xkaW5nc19hZGRyZXNzIgphcHBfZ2xvYmFsX2dldAo9PQphc3NlcnQKY2FsbHN1YiBnZXRhc3NldHN1cHBseV8wCmZyYW1lX2RpZyAtMgo+PQphc3NlcnQKaXR4bl9iZWdpbgppbnRjXzIgLy8gYXhmZXIKaXR4bl9maWVsZCBUeXBlRW51bQpieXRlY18wIC8vICJhc3NldF9pZCIKYXBwX2dsb2JhbF9nZXQKaXR4bl9maWVsZCBYZmVyQXNzZXQKZnJhbWVfZGlnIC0yCml0eG5fZmllbGQgQXNzZXRBbW91bnQKZnJhbWVfZGlnIC0zCnR4bmFzIEFjY291bnRzCml0eG5fZmllbGQgQXNzZXRSZWNlaXZlcgppdHhuX3N1Ym1pdApyZXRzdWIKCi8vIGJ1cm5fc3VwcGx5CmJ1cm5zdXBwbHlfNDoKcHJvdG8gMyAwCnR4biBTZW5kZXIKZ2xvYmFsIENyZWF0b3JBZGRyZXNzCj09Ci8vIHVuYXV0aG9yaXplZAphc3NlcnQKYnl0ZWNfMCAvLyAiYXNzZXRfaWQiCmFwcF9nbG9iYWxfZ2V0CmludGNfMCAvLyAwCiE9CmFzc2VydApmcmFtZV9kaWcgLTMKdHhuYXMgQWNjb3VudHMKYnl0ZWNfMiAvLyAiYnVybl9hZGRyZXNzIgphcHBfZ2xvYmFsX2dldAo9PQphc3NlcnQKY2FsbHN1YiBnZXRhc3NldHN1cHBseV8wCmZyYW1lX2RpZyAtMgo+PQphc3NlcnQKaXR4bl9iZWdpbgppbnRjXzIgLy8gYXhmZXIKaXR4bl9maWVsZCBUeXBlRW51bQpieXRlY18wIC8vICJhc3NldF9pZCIKYXBwX2dsb2JhbF9nZXQKaXR4bl9maWVsZCBYZmVyQXNzZXQKZnJhbWVfZGlnIC0yCml0eG5fZmllbGQgQXNzZXRBbW91bnQKZnJhbWVfZGlnIC0zCnR4bmFzIEFjY291bnRzCml0eG5fZmllbGQgQXNzZXRSZWNlaXZlcgppdHhuX3N1Ym1pdApyZXRzdWIKCi8vIGNyZWF0ZV90ZXNsYV9jb2luX2Nhc3RlcgpjcmVhdGV0ZXNsYWNvaW5jYXN0ZXJfNToKcHJvdG8gMCAwCmludGNfMCAvLyAwCmJ5dGVjXzMgLy8gIiIKZHVwCmludGNfMCAvLyAwCmR1cAp0eG5hIEFwcGxpY2F0aW9uQXJncyAxCmZyYW1lX2J1cnkgMQp0eG5hIEFwcGxpY2F0aW9uQXJncyAyCmZyYW1lX2J1cnkgMgp0eG5hIEFwcGxpY2F0aW9uQXJncyAzCmJ0b2kKZnJhbWVfYnVyeSAzCnR4bmEgQXBwbGljYXRpb25BcmdzIDQKYnRvaQpmcmFtZV9idXJ5IDQKZnJhbWVfZGlnIDEKZnJhbWVfZGlnIDIKZnJhbWVfZGlnIDMKZnJhbWVfZGlnIDQKY2FsbHN1YiBjcmVhdGV0ZXNsYWNvaW5fMQpmcmFtZV9idXJ5IDAKcHVzaGJ5dGVzIDB4MTUxZjdjNzUgLy8gMHgxNTFmN2M3NQpmcmFtZV9kaWcgMAppdG9iCmNvbmNhdApsb2cKcmV0c3ViCgovLyB1cGRhdGVfYXBwX2FkZHJlc3Nlc19jYXN0ZXIKdXBkYXRlYXBwYWRkcmVzc2VzY2FzdGVyXzY6CnByb3RvIDAgMApieXRlY18zIC8vICIiCmR1cAp0eG5hIEFwcGxpY2F0aW9uQXJncyAxCmZyYW1lX2J1cnkgMAp0eG5hIEFwcGxpY2F0aW9uQXJncyAyCmZyYW1lX2J1cnkgMQpmcmFtZV9kaWcgMApmcmFtZV9kaWcgMQpjYWxsc3ViIHVwZGF0ZWFwcGFkZHJlc3Nlc18yCnJldHN1YgoKLy8gdHJhbnNmZXJfdG9faG9sZGluZ3NfY2FzdGVyCnRyYW5zZmVydG9ob2xkaW5nc2Nhc3Rlcl83Ogpwcm90byAwIDAKaW50Y18wIC8vIDAKZHVwbiAyCnR4bmEgQXBwbGljYXRpb25BcmdzIDEKaW50Y18wIC8vIDAKZ2V0Ynl0ZQpmcmFtZV9idXJ5IDAKdHhuYSBBcHBsaWNhdGlvbkFyZ3MgMgpidG9pCmZyYW1lX2J1cnkgMQp0eG5hIEFwcGxpY2F0aW9uQXJncyAzCmludGNfMCAvLyAwCmdldGJ5dGUKZnJhbWVfYnVyeSAyCmZyYW1lX2RpZyAwCmZyYW1lX2RpZyAxCmZyYW1lX2RpZyAyCmNhbGxzdWIgdHJhbnNmZXJ0b2hvbGRpbmdzXzMKcmV0c3ViCgovLyBidXJuX3N1cHBseV9jYXN0ZXIKYnVybnN1cHBseWNhc3Rlcl84Ogpwcm90byAwIDAKaW50Y18wIC8vIDAKZHVwbiAyCnR4bmEgQXBwbGljYXRpb25BcmdzIDEKaW50Y18wIC8vIDAKZ2V0Ynl0ZQpmcmFtZV9idXJ5IDAKdHhuYSBBcHBsaWNhdGlvbkFyZ3MgMgpidG9pCmZyYW1lX2J1cnkgMQp0eG5hIEFwcGxpY2F0aW9uQXJncyAzCmludGNfMCAvLyAwCmdldGJ5dGUKZnJhbWVfYnVyeSAyCmZyYW1lX2RpZyAwCmZyYW1lX2RpZyAxCmZyYW1lX2RpZyAyCmNhbGxzdWIgYnVybnN1cHBseV80CnJldHN1Yg==",
         "clear": "I3ByYWdtYSB2ZXJzaW9uIDgKcHVzaGludCAwIC8vIDAKcmV0dXJu"
     },
     "state": {
         "global": {
-            "num_byte_slices": 1,
-            "num_uints": 0
+            "num_byte_slices": 2,
+            "num_uints": 1
         },
         "local": {
             "num_byte_slices": 0,
@@ -17,10 +38,20 @@
     "schema": {
         "global": {
             "declared": {
-                "global_text": {
+                "asset_id": {
+                    "type": "uint64",
+                    "key": "asset_id",
+                    "descr": "ID del Tesla Coin Asset"
+                },
+                "burn_address": {
                     "type": "bytes",
-                    "key": "GlobalText",
-                    "descr": "global state text"
+                    "key": "burn_address",
+                    "descr": "Direcci\u00f3n del contrato de Burn"
+                },
+                "holdings_address": {
+                    "type": "bytes",
+                    "key": "holdings_address",
+                    "descr": "Direcci\u00f3n del contrato de Holdings"
                 }
             },
             "reserved": {}
@@ -32,7 +63,92 @@
     },
     "contract": {
         "name": "MintApp",
-        "methods": [],
+        "methods": [
+            {
+                "name": "create_tesla_coin",
+                "args": [
+                    {
+                        "type": "string",
+                        "name": "asset_name"
+                    },
+                    {
+                        "type": "string",
+                        "name": "unit_name"
+                    },
+                    {
+                        "type": "uint64",
+                        "name": "total_supply"
+                    },
+                    {
+                        "type": "uint64",
+                        "name": "decimals"
+                    }
+                ],
+                "returns": {
+                    "type": "uint64"
+                },
+                "desc": "Crea el asset TSLA."
+            },
+            {
+                "name": "update_app_addresses",
+                "args": [
+                    {
+                        "type": "address",
+                        "name": "holdings_app"
+                    },
+                    {
+                        "type": "address",
+                        "name": "burn_app"
+                    }
+                ],
+                "returns": {
+                    "type": "void"
+                },
+                "desc": "Almacena las direcciones de los otros contratos."
+            },
+            {
+                "name": "transfer_to_holdings",
+                "args": [
+                    {
+                        "type": "account",
+                        "name": "receiver"
+                    },
+                    {
+                        "type": "uint64",
+                        "name": "amount"
+                    },
+                    {
+                        "type": "asset",
+                        "name": "asset"
+                    }
+                ],
+                "returns": {
+                    "type": "void"
+                },
+                "desc": "Transfiere TSLA al contrato de Holdings."
+            },
+            {
+                "name": "burn_supply",
+                "args": [
+                    {
+                        "type": "account",
+                        "name": "receiver"
+                    },
+                    {
+                        "type": "uint64",
+                        "name": "amount"
+                    },
+                    {
+                        "type": "asset",
+                        "name": "asset"
+                    }
+                ],
+                "returns": {
+                    "type": "void"
+                },
+                "desc": "Transfiere TSLA al contrato de Burn."
+            }
+        ],
         "networks": {}
     },
     "bare_call_config": {

@@ -2,8 +2,7 @@
   // General - see also /.editorconfig
   "editor.formatOnSave": true,
   "editor.codeActionsOnSave": {
-    // Don't want to use isort because it conflicts with Ruff - see run on save below
-    "source.organizeImports": false
+    "source.organizeImports": "never"
   },
   "files.exclude": {
     "**/.git": true,
@@ -15,7 +14,6 @@
     "**/__pycache__": true,
     ".idea": true
   },
-
   // Python
   "platformSettings.autoLoad": true,
   "python.defaultInterpreterPath": "${workspaceFolder}/.venv",
@@ -31,9 +29,7 @@
   },
   "python.linting.enabled": true,
   "python.linting.lintOnSave": true,
-
   "ruff.importStrategy": "fromEnvironment",
-
   "python.linting.pylintEnabled": false,
   "python.linting.mypyEnabled": false,
   "mypy.configFile": "pyproject.toml",
@@ -59,5 +55,9 @@
         "cmd": "${workspaceFolder}/.venv/scripts/ruff ${file} --fix"
       }
     ]
-  }
+  },
+  "cursorpyright.analysis.diagnosticSeverityOverrides": {
+    "reportShadowedImports": "none"
+  },
+  "cursorpyright.analysis.typeCheckingMode": "off"
 }

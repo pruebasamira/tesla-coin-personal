@@ -1,5 +1,90 @@
 {
     "name": "MintApp",
-    "methods": [],
+    "methods": [
+        {
+            "name": "create_tesla_coin",
+            "args": [
+                {
+                    "type": "string",
+                    "name": "asset_name"
+                },
+                {
+                    "type": "string",
+                    "name": "unit_name"
+                },
+                {
+                    "type": "uint64",
+                    "name": "total_supply"
+                },
+                {
+                    "type": "uint64",
+                    "name": "decimals"
+                }
+            ],
+            "returns": {
+                "type": "uint64"
+            },
+            "desc": "Crea el asset TSLA."
+        },
+        {
+            "name": "update_app_addresses",
+            "args": [
+                {
+                    "type": "address",
+                    "name": "holdings_app"
+                },
+                {
+                    "type": "address",
+                    "name": "burn_app"
+                }
+            ],
+            "returns": {
+                "type": "void"
+            },
+            "desc": "Almacena las direcciones de los otros contratos."
+        },
+        {
+            "name": "transfer_to_holdings",
+            "args": [
+                {
+                    "type": "account",
+                    "name": "receiver"
+                },
+                {
+                    "type": "uint64",
+                    "name": "amount"
+                },
+                {
+                    "type": "asset",
+                    "name": "asset"
+                }
+            ],
+            "returns": {
+                "type": "void"
+            },
+            "desc": "Transfiere TSLA al contrato de Holdings."
+        },
+        {
+            "name": "burn_supply",
+            "args": [
+                {
+                    "type": "account",
+                    "name": "receiver"
+                },
+                {
+                    "type": "uint64",
+                    "name": "amount"
+                },
+                {
+                    "type": "asset",
+                    "name": "asset"
+                }
+            ],
+            "returns": {
+                "type": "void"
+            },
+            "desc": "Transfiere TSLA al contrato de Burn."
+        }
+    ],
     "networks": {}
 }
