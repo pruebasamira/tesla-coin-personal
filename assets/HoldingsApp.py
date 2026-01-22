@@ -12,7 +12,7 @@ from pyteal import (
     TxnField,
     TxnType,
     abi,
-    Txn  # Añadimos Txn para usar el sender
+    Txn  
 )
 
 class HoldingsState:

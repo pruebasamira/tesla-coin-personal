@@ -23,11 +23,11 @@ class MintState:
         descr="ID del Tesla Coin Asset"
     )
     holdings_address = GlobalStateValue(
-        stack_type=TealType.bytes,  # CORREGIDO: De TealType.addr a TealType.bytes
+        stack_type=TealType.bytes,
         descr="Dirección del contrato de Holdings"
     )
     burn_address = GlobalStateValue(
-        stack_type=TealType.bytes,  # CORREGIDO: De TealType.addr a TealType.bytes
+        stack_type=TealType.bytes,
         descr="Dirección del contrato de Burn"
     )
 

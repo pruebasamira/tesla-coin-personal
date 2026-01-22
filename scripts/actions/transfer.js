@@ -8,7 +8,7 @@ const client = new algosdk.Algodv2(token, server, port);
 const mnemonic = "rich omit cost lizard huge region broken hero loan slam reunion social glad siege this best derive quantum gorilla legend wisdom post fashion about pride";
 const creator = algosdk.mnemonicToSecretKey(mnemonic);
 
-// IDs de las aplicaciones según tu despliegue exitoso
+
 const MINT_APP_ID = 1005;
 const HOLDINGS_APP_ID = 1006;
 const BURN_APP_ID = 1007;
@@ -23,7 +23,6 @@ async function main() {
     console.log("--- Iniciando Configuración del Ecosistema ---");
 
     // 1. VINCULAR DIRECCIONES EN MINT APP
-    // Esto soluciona el error "cannot compare ([]byte to uint64)"
     console.log("⚙️  Configurando direcciones de Holdings y Burn en MintApp...");
     const methodUpdateAddr = new algosdk.ABIMethod({
       name: "update_app_addresses",

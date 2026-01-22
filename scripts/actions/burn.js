@@ -8,7 +8,7 @@ const client = new algosdk.Algodv2(token, server, port);
 const mnemonic = "rich omit cost lizard huge region broken hero loan slam reunion social glad siege this best derive quantum gorilla legend wisdom post fashion about pride";
 const creator = algosdk.mnemonicToSecretKey(mnemonic);
 
-// --- CAMBIA ESTOS IDS SI TU TERMINAL DICE OTROS ---
+
 const MINT_APP_ID = 1005;
 const BURN_APP_ID = 1007;
 const ASSET_ID = 1012;

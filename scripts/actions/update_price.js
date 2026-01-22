@@ -10,7 +10,7 @@ const client = new algosdk.Algodv2(token, server, port);
 const mnemonic = "rich omit cost lizard huge region broken hero loan slam reunion social glad siege this best derive quantum gorilla legend wisdom post fashion about pride";
 const creator = algosdk.mnemonicToSecretKey(mnemonic);
 
-// --- ID DE HOLDINGS APP (1006) ---
+
 const HOLDINGS_APP_ID = 1006;
 
 async function main() {
@@ -20,7 +20,7 @@ async function main() {
 
     console.log("--- Actualizando Precio en Holdings ---");
 
-    // Cargamos el contrato para obtener el método ABI
+
     const contractJson = JSON.parse(fs.readFileSync('./artifacts/HoldingsApp/contract.json', 'utf8'));
     const contract = new algosdk.ABIContract(contractJson);
 

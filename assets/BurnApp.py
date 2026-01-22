@@ -13,7 +13,7 @@ from pyteal import (
 )
 
 class BurnState:
-    # Estado global para guardar el ID del token que vamos a quemar
+
     asset_id = GlobalStateValue(
         stack_type=TealType.uint64,
         default=Int(0),
@@ -31,7 +31,7 @@ def init_burn(asset: abi.Uint64) -> Expr:
 def opt_in_to_asset(asset: abi.Asset) -> Expr:
     """Permite que el contrato haga Opt-in para poder recibir el token."""
     return Seq(
-        # Verificamos que el asset pasado sea el mismo que configuramos en init_burn
+        
         Assert(asset.asset_id() == app.state.asset_id.get()),
         InnerTxnBuilder.Begin(),
         InnerTxnBuilder.SetFields({
